@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minimarket Don Víctor – Todo en un solo lugar</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Nunito:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <a href="#inicio" class="logo">
+        <div class="logo-icon">🛒</div>
+        <div class="logo-text">
+            <span>Minimarket</span>
+            <span>Don Víctor</span>
+        </div>
+    </a>
+
+    <ul class="nav-menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#ofertas">Ofertas</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#" class="nav-carrito">🛒 Carrito (0)</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+    <div class="hero-content">
+        <div class="hero-badge">
+            Precios bajos todos los días
+        </div>
+
+        <h1>Todo lo que necesitas en <span>un solo lugar</span></h1>
+
+        <p>
+            Frutas frescas, abarrotes, bebidas, lácteos y más.
+            Encuentra todo para tu hogar a precios justos y con la mejor atención.
+        </p>
+
+        <div class="hero-btns">
+            <a href="#productos" class="btn-primary"> Ver Productos</a>
+            <a href="#ofertas" class="btn-secondary"> Ofertas del Día</a>
+        </div>
+    </div>
+</section>
+
+<!-- PRODuctos-->
+<section id="productos" class="section">
+
+    <div class="section-header">
+        <div class="section-title">
+            <h2>Nuestros Productos</h2>
+        </div>
+    </div>
+
+    <div class="ofertas-grid">
+
+        <div class="oferta-card">
+            <div class="card-img"></div>
+
+            <div class="card-body">
+                <h4>Gaseosas</h4>
+                <p class="cat">Bebidas</p>
+            </div>
+        </div>
+
+        <div class="oferta-card">
+            <div class="card-img"></div>
+
+            <div class="card-body">
+                <h4>Frutas Frescas</h4>
+                <p class="cat">Frutas y verduras</p>
+            </div>
+        </div>
+
+        <div class="oferta-card">
+            <div class="card-img"></div>
+            <div class="card-body">
+                <h4>Panadería</h4>
+                <p class="cat">Pan fresco</p>
+            </div>
+        </div>
+
+        <div class="oferta-card">
+            <div class="card-img"></div>
+
+            <div class="card-body">
+                <h4>Lácteos</h4>
+                <p class="cat">Productos frescos</p>
+            </div>
+        </div>
+
+        <div class="oferta-card">
+            <div class="card-img"></div>
+
+            <div class="card-body">
+                <h4>Carnes</h4>
+                <p class="cat">Carnes frescas</p>
+            </div>
+        </div>
+
+        <div class="oferta-card">
+            <div class="card-img"></div>
+
+            <div class="card-body">
+                <h4>Snacks</h4>
+                <p class="cat">Dulces y galletas</p>
+            </div>
+        </div>
+
+        <div class="oferta-card">
+            <div class="card-img"></div>
+
+            <div class="card-body">
+                <h4>Limpieza</h4>
+                <p class="cat">Productos del hogar</p>
+            </div>
+        </div>
+
+        <div class="oferta-card">
+            <div class="card-img"></div></div>
+
+            <div class="card-body">
+                <h4>Huevos</h4>
+                <p class="cat">Canasta básica</p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- OFERTAS -->
+<section id="ofertas" class="section">
+
+    <div class="section-header">
+        <div class="section-title">
+            <h2>Ofertas del Día</h2>
+            <span class="tag-rojo">HOT</span>
+        </div>
+    </div>
+
+    <div class="ofertas-grid">
+
+        <div class="oferta-card"
+            data-producto="Manzanas Importadas">
+
+            <div class="oferta-badge">-30%</div>
+
+            <div class="card-img"></div>
+
+            <div class="card-body">
+                <h4>Manzanas Importadas</h4>
+
+                <p class="cat">Frutas y verduras</p>
+
+                <div class="precio-wrap">
+                    <span class="precio-nuevo">S/ 2.50</span>
+                    <span class="precio-viejo">S/ 3.50</span>
+
+                    <button class="btn-agregar">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="oferta-card"
+            data-producto="Leche Gloria 1L">
+
+            <div class="oferta-badge">-20%</div>
+
+            <div class="card-img"></div>
+
+            <div class="card-body">
+                <h4>Leche Gloria 1L</h4>
+
+                <p class="cat">Lácteos</p>
+
+                <div class="precio-wrap">
+                    <span class="precio-nuevo">S/ 4.80</span>
+                    <span class="precio-viejo">S/ 5.90</span>
+
+                    <button class="btn-agregar">+</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<!-- SOBRE NOSOTROS -->
+<section id="nosotros" class="section contacto">
+
+    <div class="section-title center">
+        <h2>Sobre Nosotros</h2>
+    </div>
+
+    <div style="
+        max-width: 800px;
+        margin: auto;
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        box-shadow: var(--sombra);
+        text-align: center;
+    ">
+
+        <h3 style="
+            font-family: 'Sora', sans-serif;
+            margin-bottom: 20px;
+            color: var(--rojo);
+        ">
+            Minimarket Don Víctor
+        </h3>
+
+        <p style="
+            line-height: 1.8;
+            color: #555;
+            font-size: 16px;
+        ">
+           Caserito, aquí en Minimarket Don Víctor somos tu tienda de confianza, la que está cerca de ti y te conoce de verdad. Nacimos con el sueño de ofrecerte todo lo que necesitas para tu hogar en un solo lugar, con la calidez de un vecino que te atiende como te mereces. Llevamos años sirviendo a nuestra comunidad, seleccionando cada producto con mucho cuidado: desde las frutas y verduras más frescas del día, hasta los abarrotes, lácteos, bebidas y artículos de limpieza de las mejores marcas, siempre garantizando calidad y precios justos que cuiden tu bolsillo.
+No somos solo un negocio, somos parte de tu familia y de tu barrio. Nuestro equipo está aquí para escucharte, asesorarte y darte esa atención amable y cercana que no encuentras en cualquier lado. Creemos firmemente que comprar bien no significa gastar de más, por eso trabajamos día a día para traerte las mejores ofertas y promociones, porque queremos que ahorres y te lleves siempre lo mejor. Gracias por elegirnos y permitirnos ser parte de tus días; seguiremos creciendo y mejorando, siempre pensando en ti, porque tú eres lo más importante para nosotros.
+        </p>
+
+    </div>
+
+</section>
+<!-- CONTACTO -->
+<section id="contacto" class="section contacto">
+
+    <div class="section-title center">
+        <h2>Contacto</h2>
+    </div>
+
+    <form id="contactForm" class="contact-form">
+
+        <input type="text"
+            placeholder="Tu nombre">
+
+        <input type="tel"
+            placeholder="+51">
+
+        <textarea
+            rows="4"
+            placeholder="Escribe tu mensaje">
+        </textarea>
+
+        <button type="submit" class="btn-enviar">
+            Enviar mensaje
+        </button>
+
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Minimarket Don Víctor</p>
+</footer>
+<div class="footer-col">
+
+    <h4>Servicio al Cliente</h4>
+
+    <a href="#">
+        Horario de atención:
+        <br>
+        Lunes a domingo
+        <br>
+        7 AM - 10 PM
+    </a>
+
+    <a href="#">
+        Políticas de cambios y devoluciones
+    </a>
+
+    <a href="#">
+        Política de Privacidad
+    </a>
+
+    <a href="#">
+        Términos y condiciones
+    </a>
+
+    <a href="#">
+        Comprobante electrónico
+    </a>
+
+</div>
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
